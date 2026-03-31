@@ -1,0 +1,143 @@
+{
+  "uai": "0595168X",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE MAXENCE VAN DER MEERSCH",
+  "adresse": "1 avenue Maxence Van Der Meersch",
+  "code_postal": "59052",
+  "commune": "ROUBAIX",
+  "departement": "NORD",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.5516",
+  "latitude": 50.68,
+  "longitude": 3.21,
+  "classement_2025": {
+    "eligible": false,
+    "raison_exclusion": "Donnees manquantes",
+    "rang": null,
+    "score": null,
+    "nb_classes": 404,
+    "rang_2024": 375,
+    "evolution": null,
+    "indicateur_cle_variation": null
+  },
+  "indicateur_cle": null,
+  "indicateurs_2025": {
+    "taux_reu_brut": 68.0,
+    "va_reu": null,
+    "note_ecrit_brute": 7.5,
+    "va_note_ecrit": null,
+    "taux_acces_6e_3e": 87.0,
+    "nb_candidats": 112
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 59.0,
+    "va_reu": 1.0,
+    "note_ecrit_brute": 7.3,
+    "va_note_ecrit": 0.4,
+    "taux_acces_6e_3e": 74.0,
+    "nb_candidats": 114
+  },
+  "ips": {
+    "valeur": 71.8,
+    "ecart_type": 19.3,
+    "percentile": 4,
+    "quintile": 1,
+    "bucket": "faible",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q1"
+  },
+  "ips_academie": {
+    "valeur": 71.8,
+    "moyenne_academie": 96.9,
+    "ecart": -25.1,
+    "percentile": 4,
+    "quintile": 1,
+    "position": "très défavorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "nouveau",
+    "contexte_social": "très défavorisé",
+    "lecture_performance": null,
+    "profil_histoire": "trajectoire stable"
+  },
+  "contexte": {
+    "education_prioritaire": true
+  },
+  "narration": null,
+  "series": [
+    {
+      "uai": "0595168X",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 344,
+      "score": 8.68,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 115,
+      "taux_reu": 74.0,
+      "va_reu": 10.0,
+      "note_ecrit": 6.7,
+      "va_note_ecrit": 0.1,
+      "taux_acces": 80.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0595168X",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 402,
+      "score": 5.93,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 118,
+      "taux_reu": 64.0,
+      "va_reu": -1.0,
+      "note_ecrit": 7.3,
+      "va_note_ecrit": -0.5,
+      "taux_acces": 81.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0595168X",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 375,
+      "score": 6.11,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 114,
+      "taux_reu": 59.0,
+      "va_reu": 1.0,
+      "note_ecrit": 7.3,
+      "va_note_ecrit": 0.4,
+      "taux_acces": 74.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0595168X",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": null,
+      "score": null,
+      "eligible": false,
+      "raison_exclusion": "Donnees manquantes",
+      "nb_candidats": 112,
+      "taux_reu": 68.0,
+      "va_reu": null,
+      "note_ecrit": 7.5,
+      "va_note_ecrit": null,
+      "taux_acces": 87.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

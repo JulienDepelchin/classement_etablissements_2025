@@ -1,0 +1,156 @@
+{
+  "uai": "0620130E",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE DES MARCHES DE L'ARTOIS",
+  "adresse": "17 rue de la Mairie",
+  "code_postal": "62860",
+  "commune": "MARQUION",
+  "departement": "PAS-DE-CALAIS",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.3103",
+  "latitude": 50.21,
+  "longitude": 3.08,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 261,
+    "score": 9.88,
+    "nb_classes": 404,
+    "rang_2024": 182,
+    "evolution": -79,
+    "indicateur_cle_variation": "- taux_reu_brut"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 82.0,
+    "va": -5.0,
+    "type": "negatif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 82.0,
+    "va_reu": -5.0,
+    "note_ecrit_brute": 10.5,
+    "va_note_ecrit": 0.0,
+    "taux_acces_6e_3e": 94.0,
+    "nb_candidats": 95
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 90.0,
+    "va_reu": -1.0,
+    "note_ecrit_brute": 10.9,
+    "va_note_ecrit": -0.1,
+    "taux_acces_6e_3e": 96.0,
+    "nb_candidats": 114
+  },
+  "ips": {
+    "valeur": 96.2,
+    "ecart_type": 32.5,
+    "percentile": 55,
+    "quintile": 3,
+    "bucket": "moyen",
+    "ref_national": 106.1,
+    "ref_departemental": 95.5,
+    "peer_group": "college_PAS-DE-CALAIS_Q3"
+  },
+  "ips_academie": {
+    "valeur": 96.2,
+    "moyenne_academie": 96.9,
+    "ecart": -0.7,
+    "percentile": 55,
+    "quintile": 3,
+    "position": "dans la moyenne"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte baisse",
+    "contexte_social": "dans la moyenne",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "recul marqué"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "261e sur 404",
+    "evolution_texte": "en forte baisse de 79 places",
+    "indicateur_cle_texte": "Point de vigilance principal : réussite, avec une valeur ajoutée de −5 points.",
+    "contexte_ips": "Le profil social de l’établissement se situe dans la moyenne académique.",
+    "phrase_courte": "En 2025, ce collège décroche au classement et se retrouve à la 261e sur 404.",
+    "phrase_longue": "En 2025, ce collège chute de 79 places et se retrouve à la 261e sur 404. Point de vigilance principal : réussite, avec une valeur ajoutée de −5 points. Le profil social de l’établissement se situe dans la moyenne académique."
+  },
+  "series": [
+    {
+      "uai": "0620130E",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 36,
+      "score": 13.87,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 101,
+      "taux_reu": 97.0,
+      "va_reu": 6.0,
+      "note_ecrit": 11.0,
+      "va_note_ecrit": 0.7,
+      "taux_acces": 94.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0620130E",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 156,
+      "score": 12.34,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 124,
+      "taux_reu": 90.0,
+      "va_reu": -2.0,
+      "note_ecrit": 11.8,
+      "va_note_ecrit": 0.7,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0620130E",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 182,
+      "score": 10.81,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 114,
+      "taux_reu": 90.0,
+      "va_reu": -1.0,
+      "note_ecrit": 10.9,
+      "va_note_ecrit": -0.1,
+      "taux_acces": 96.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0620130E",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 261,
+      "score": 9.88,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 95,
+      "taux_reu": 82.0,
+      "va_reu": -5.0,
+      "note_ecrit": 10.5,
+      "va_note_ecrit": 0.0,
+      "taux_acces": 94.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

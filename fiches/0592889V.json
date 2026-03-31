@@ -1,0 +1,156 @@
+{
+  "uai": "0592889V",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE PRIVE CHARLEMAGNE",
+  "adresse": "16 rue Anatole France",
+  "code_postal": "59811",
+  "commune": "LESQUIN",
+  "departement": "NORD",
+  "secteur": "PR",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.7631",
+  "latitude": 50.59,
+  "longitude": 3.12,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 136,
+    "score": 11.84,
+    "nb_classes": 404,
+    "rang_2024": 127,
+    "evolution": -9,
+    "indicateur_cle_variation": "- va_note_ecrit"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 100.0,
+    "va": 3.0,
+    "type": "positif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 100.0,
+    "va_reu": 3.0,
+    "note_ecrit_brute": 13.0,
+    "va_note_ecrit": -0.1,
+    "taux_acces_6e_3e": 88.0,
+    "nb_candidats": 170
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 100.0,
+    "va_reu": 2.0,
+    "note_ecrit_brute": 13.6,
+    "va_note_ecrit": 0.3,
+    "taux_acces_6e_3e": 83.0,
+    "nb_candidats": 164
+  },
+  "ips": {
+    "valeur": 135.2,
+    "ecart_type": 31.1,
+    "percentile": 97,
+    "quintile": 5,
+    "bucket": "élevé",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q5"
+  },
+  "ips_academie": {
+    "valeur": 135.2,
+    "moyenne_academie": 96.9,
+    "ecart": 38.3,
+    "percentile": 97,
+    "quintile": 5,
+    "position": "très favorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "stable",
+    "contexte_social": "très favorisé",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "trajectoire stable"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "136e sur 404",
+    "evolution_texte": "en légère baisse de 9 places",
+    "indicateur_cle_texte": "Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +3 points.",
+    "contexte_ips": "L’établissement fait partie des établissements les plus favorisés de l’académie.",
+    "phrase_courte": "En 2025, ce collège se maintient à la 136e sur 404.",
+    "phrase_longue": "En 2025, ce collège se classe 136e sur 404. Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +3 points. L’établissement fait partie des établissements les plus favorisés de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0592889V",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": null,
+      "score": null,
+      "eligible": false,
+      "raison_exclusion": "Donnees manquantes",
+      "nb_candidats": 171,
+      "taux_reu": 100.0,
+      "va_reu": null,
+      "note_ecrit": 12.8,
+      "va_note_ecrit": null,
+      "taux_acces": 83.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0592889V",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 86,
+      "score": 13.21,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 166,
+      "taux_reu": 100.0,
+      "va_reu": 2.0,
+      "note_ecrit": 14.0,
+      "va_note_ecrit": 0.5,
+      "taux_acces": 85.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0592889V",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 127,
+      "score": 11.91,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 164,
+      "taux_reu": 100.0,
+      "va_reu": 2.0,
+      "note_ecrit": 13.6,
+      "va_note_ecrit": 0.3,
+      "taux_acces": 83.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0592889V",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 136,
+      "score": 11.84,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 170,
+      "taux_reu": 100.0,
+      "va_reu": 3.0,
+      "note_ecrit": 13.0,
+      "va_note_ecrit": -0.1,
+      "taux_acces": 88.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

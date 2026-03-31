@@ -1,0 +1,156 @@
+{
+  "uai": "0592911U",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE PRIVE SAINT JOSEPH",
+  "adresse": "52 rue Chanzy",
+  "code_postal": "59350",
+  "commune": "SAINT ANDRE LEZ LILLE",
+  "departement": "NORD",
+  "secteur": "PR",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.14178",
+  "latitude": 50.66,
+  "longitude": 3.05,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 8,
+    "score": 15.09,
+    "nb_classes": 404,
+    "rang_2024": 38,
+    "evolution": 30,
+    "indicateur_cle_variation": "+ va_note_ecrit"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 99.0,
+    "va": 8.0,
+    "type": "positif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 99.0,
+    "va_reu": 8.0,
+    "note_ecrit_brute": 13.2,
+    "va_note_ecrit": 1.8,
+    "taux_acces_6e_3e": 84.0,
+    "nb_candidats": 76
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 98.0,
+    "va_reu": 6.0,
+    "note_ecrit_brute": 13.1,
+    "va_note_ecrit": 1.5,
+    "taux_acces_6e_3e": 83.0,
+    "nb_candidats": 63
+  },
+  "ips": {
+    "valeur": 109.1,
+    "ecart_type": 29.7,
+    "percentile": 77,
+    "quintile": 4,
+    "bucket": "élevé",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q4"
+  },
+  "ips_academie": {
+    "valeur": 109.1,
+    "moyenne_academie": 96.9,
+    "ecart": 12.2,
+    "percentile": 77,
+    "quintile": 4,
+    "position": "favorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "hausse",
+    "contexte_social": "favorisé",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "bonne dynamique"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "8e sur 404",
+    "evolution_texte": "en hausse de 30 places",
+    "indicateur_cle_texte": "Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +8 points.",
+    "contexte_ips": "L’établissement accueille un public plutôt favorisé à l’échelle de l’académie.",
+    "phrase_courte": "Ce collège poursuit sa progression en 2025 et atteint la 8e sur 404.",
+    "phrase_longue": "En 2025, ce collège progresse de 30 places et se classe 8e sur 404. Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +8 points. L’établissement accueille un public plutôt favorisé à l’échelle de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0592911U",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 85,
+      "score": 12.97,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 76,
+      "taux_reu": 100.0,
+      "va_reu": 5.0,
+      "note_ecrit": 12.1,
+      "va_note_ecrit": 0.6,
+      "taux_acces": 82.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0592911U",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 7,
+      "score": 15.12,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 76,
+      "taux_reu": 100.0,
+      "va_reu": 5.0,
+      "note_ecrit": 13.6,
+      "va_note_ecrit": 2.0,
+      "taux_acces": 81.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0592911U",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 38,
+      "score": 13.87,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 63,
+      "taux_reu": 98.0,
+      "va_reu": 6.0,
+      "note_ecrit": 13.1,
+      "va_note_ecrit": 1.5,
+      "taux_acces": 83.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0592911U",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 8,
+      "score": 15.09,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 76,
+      "taux_reu": 99.0,
+      "va_reu": 8.0,
+      "note_ecrit": 13.2,
+      "va_note_ecrit": 1.8,
+      "taux_acces": 84.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

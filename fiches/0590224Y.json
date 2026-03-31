@@ -1,0 +1,156 @@
+{
+  "uai": "0590224Y",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE JEAN-BAPTISTE CARPEAUX",
+  "adresse": "Rue Edmond Membré",
+  "code_postal": "59322",
+  "commune": "VALENCIENNES",
+  "departement": "NORD",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.13888",
+  "latitude": 50.36,
+  "longitude": 3.52,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 280,
+    "score": 9.51,
+    "nb_classes": 404,
+    "rang_2024": 336,
+    "evolution": 56,
+    "indicateur_cle_variation": "+ taux_acces_6e_3e"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 86.0,
+    "va": 1.0,
+    "type": "positif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 86.0,
+    "va_reu": 1.0,
+    "note_ecrit_brute": 10.4,
+    "va_note_ecrit": -0.3,
+    "taux_acces_6e_3e": 88.0,
+    "nb_candidats": 139
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 85.0,
+    "va_reu": -1.0,
+    "note_ecrit_brute": 10.6,
+    "va_note_ecrit": -0.6,
+    "taux_acces_6e_3e": 81.0,
+    "nb_candidats": 124
+  },
+  "ips": {
+    "valeur": 104.9,
+    "ecart_type": 44.0,
+    "percentile": 71,
+    "quintile": 4,
+    "bucket": "élevé",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q4"
+  },
+  "ips_academie": {
+    "valeur": 104.9,
+    "moyenne_academie": 96.9,
+    "ecart": 8.0,
+    "percentile": 71,
+    "quintile": 4,
+    "position": "favorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte hausse",
+    "contexte_social": "favorisé",
+    "lecture_performance": "résultats en retrait",
+    "profil_histoire": "progression spectaculaire"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "280e sur 404",
+    "evolution_texte": "en forte hausse de 56 places",
+    "indicateur_cle_texte": "Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +1 points.",
+    "contexte_ips": "L’établissement accueille un public plutôt favorisé à l’échelle de l’académie.",
+    "phrase_courte": "En 2025, ce collège bondit au classement et atteint la 280e sur 404 — en forte hausse de 56 places.",
+    "phrase_longue": "En 2025, ce collège gagne 56 places et se classe 280e sur 404. Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +1 points. L’établissement accueille un public plutôt favorisé à l’échelle de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0590224Y",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 277,
+      "score": 10.27,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 116,
+      "taux_reu": 91.0,
+      "va_reu": 1.0,
+      "note_ecrit": 9.4,
+      "va_note_ecrit": -0.7,
+      "taux_acces": 94.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0590224Y",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 130,
+      "score": 12.66,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 164,
+      "taux_reu": 95.0,
+      "va_reu": 7.0,
+      "note_ecrit": 11.3,
+      "va_note_ecrit": 0.2,
+      "taux_acces": 94.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0590224Y",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 336,
+      "score": 7.95,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 124,
+      "taux_reu": 85.0,
+      "va_reu": -1.0,
+      "note_ecrit": 10.6,
+      "va_note_ecrit": -0.6,
+      "taux_acces": 81.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0590224Y",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 280,
+      "score": 9.51,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 139,
+      "taux_reu": 86.0,
+      "va_reu": 1.0,
+      "note_ecrit": 10.4,
+      "va_note_ecrit": -0.3,
+      "taux_acces": 88.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

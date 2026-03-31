@@ -1,0 +1,156 @@
+{
+  "uai": "0593144X",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE PRIVE SAINTE ANNE",
+  "adresse": "6 rue des Censes d'en Haut",
+  "code_postal": "59990",
+  "commune": "SEBOURG",
+  "departement": "NORD",
+  "secteur": "PR",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.13335",
+  "latitude": 50.34,
+  "longitude": 3.64,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 103,
+    "score": 12.39,
+    "nb_classes": 404,
+    "rang_2024": 41,
+    "evolution": -62,
+    "indicateur_cle_variation": "- va_note_ecrit"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 100.0,
+    "va": 6.0,
+    "type": "positif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 100.0,
+    "va_reu": 6.0,
+    "note_ecrit_brute": 11.9,
+    "va_note_ecrit": 0.2,
+    "taux_acces_6e_3e": 90.0,
+    "nb_candidats": 96
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 99.0,
+    "va_reu": 4.0,
+    "note_ecrit_brute": 13.1,
+    "va_note_ecrit": 1.0,
+    "taux_acces_6e_3e": 91.0,
+    "nb_candidats": 87
+  },
+  "ips": {
+    "valeur": 119.9,
+    "ecart_type": 33.7,
+    "percentile": 89,
+    "quintile": 5,
+    "bucket": "élevé",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q5"
+  },
+  "ips_academie": {
+    "valeur": 119.9,
+    "moyenne_academie": 96.9,
+    "ecart": 23.0,
+    "percentile": 89,
+    "quintile": 5,
+    "position": "très favorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte baisse",
+    "contexte_social": "très favorisé",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "recul marqué"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "103e sur 404",
+    "evolution_texte": "en forte baisse de 62 places",
+    "indicateur_cle_texte": "Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +6 points.",
+    "contexte_ips": "L’établissement fait partie des établissements les plus favorisés de l’académie.",
+    "phrase_courte": "En 2025, ce collège décroche au classement et se retrouve à la 103e sur 404.",
+    "phrase_longue": "En 2025, ce collège chute de 62 places et se retrouve à la 103e sur 404. Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +6 points. L’établissement fait partie des établissements les plus favorisés de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0593144X",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": null,
+      "score": null,
+      "eligible": false,
+      "raison_exclusion": "Donnees manquantes",
+      "nb_candidats": 78,
+      "taux_reu": 97.0,
+      "va_reu": null,
+      "note_ecrit": 12.1,
+      "va_note_ecrit": null,
+      "taux_acces": 86.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0593144X",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 134,
+      "score": 12.62,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 74,
+      "taux_reu": 99.0,
+      "va_reu": 1.0,
+      "note_ecrit": 13.2,
+      "va_note_ecrit": 0.2,
+      "taux_acces": 88.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0593144X",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 41,
+      "score": 13.83,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 87,
+      "taux_reu": 99.0,
+      "va_reu": 4.0,
+      "note_ecrit": 13.1,
+      "va_note_ecrit": 1.0,
+      "taux_acces": 91.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0593144X",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 103,
+      "score": 12.39,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 96,
+      "taux_reu": 100.0,
+      "va_reu": 6.0,
+      "note_ecrit": 11.9,
+      "va_note_ecrit": 0.2,
+      "taux_acces": 90.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

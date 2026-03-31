@@ -1,0 +1,156 @@
+{
+  "uai": "0622431F",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE REPUBLIQUE",
+  "adresse": "Place de la République",
+  "code_postal": "62100",
+  "commune": "CALAIS",
+  "departement": "PAS-DE-CALAIS",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.6050",
+  "latitude": 50.95,
+  "longitude": 1.86,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 3,
+    "score": 15.82,
+    "nb_classes": 404,
+    "rang_2024": 168,
+    "evolution": 165,
+    "indicateur_cle_variation": "+ va_note_ecrit"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 87.0,
+    "va": 18.0,
+    "type": "positif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 87.0,
+    "va_reu": 18.0,
+    "note_ecrit_brute": 11.1,
+    "va_note_ecrit": 2.6,
+    "taux_acces_6e_3e": 86.0,
+    "nb_candidats": 62
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 82.0,
+    "va_reu": 4.0,
+    "note_ecrit_brute": 10.7,
+    "va_note_ecrit": 1.4,
+    "taux_acces_6e_3e": 78.0,
+    "nb_candidats": 61
+  },
+  "ips": {
+    "valeur": 77.6,
+    "ecart_type": 25.4,
+    "percentile": 12,
+    "quintile": 1,
+    "bucket": "faible",
+    "ref_national": 106.1,
+    "ref_departemental": 95.5,
+    "peer_group": "college_PAS-DE-CALAIS_Q1"
+  },
+  "ips_academie": {
+    "valeur": 77.6,
+    "moyenne_academie": 96.9,
+    "ecart": -19.3,
+    "percentile": 12,
+    "quintile": 1,
+    "position": "très défavorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte hausse",
+    "contexte_social": "très défavorisé",
+    "lecture_performance": "surperformance",
+    "profil_histoire": "progression spectaculaire"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "3e sur 404",
+    "evolution_texte": "en forte hausse de 165 places",
+    "indicateur_cle_texte": "Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +18 points.",
+    "contexte_ips": "L’établissement accueille un public parmi les plus défavorisés de l’académie.",
+    "phrase_courte": "En 2025, ce collège bondit au classement et atteint la 3e sur 404 — en forte hausse de 165 places.",
+    "phrase_longue": "En 2025, ce collège gagne 165 places et se classe 3e sur 404. Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +18 points. L’établissement accueille un public parmi les plus défavorisés de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0622431F",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 131,
+      "score": 12.26,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 53,
+      "taux_reu": 94.0,
+      "va_reu": 3.0,
+      "note_ecrit": 10.9,
+      "va_note_ecrit": 0.8,
+      "taux_acces": 82.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0622431F",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 91,
+      "score": 13.2,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 55,
+      "taux_reu": 91.0,
+      "va_reu": 6.0,
+      "note_ecrit": 11.2,
+      "va_note_ecrit": 1.5,
+      "taux_acces": 84.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0622431F",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 168,
+      "score": 11.12,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 61,
+      "taux_reu": 82.0,
+      "va_reu": 4.0,
+      "note_ecrit": 10.7,
+      "va_note_ecrit": 1.4,
+      "taux_acces": 78.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0622431F",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 3,
+      "score": 15.82,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 62,
+      "taux_reu": 87.0,
+      "va_reu": 18.0,
+      "note_ecrit": 11.1,
+      "va_note_ecrit": 2.6,
+      "taux_acces": 86.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

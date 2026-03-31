@@ -1,0 +1,156 @@
+{
+  "uai": "0594415D",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE GILLES DE CHIN",
+  "adresse": "Rue de Klotten",
+  "code_postal": "59145",
+  "commune": "BERLAIMONT",
+  "departement": "NORD",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.7832",
+  "latitude": 50.21,
+  "longitude": 3.81,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 294,
+    "score": 9.31,
+    "nb_classes": 404,
+    "rang_2024": 73,
+    "evolution": -221,
+    "indicateur_cle_variation": "- va_note_ecrit"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 83.0,
+    "va": -4.0,
+    "type": "negatif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 83.0,
+    "va_reu": -4.0,
+    "note_ecrit_brute": 9.9,
+    "va_note_ecrit": -0.3,
+    "taux_acces_6e_3e": 94.0,
+    "nb_candidats": 78
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 92.0,
+    "va_reu": 12.0,
+    "note_ecrit_brute": 10.1,
+    "va_note_ecrit": 0.7,
+    "taux_acces_6e_3e": 97.0,
+    "nb_candidats": 60
+  },
+  "ips": {
+    "valeur": 96.7,
+    "ecart_type": 32.7,
+    "percentile": 56,
+    "quintile": 3,
+    "bucket": "moyen",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q3"
+  },
+  "ips_academie": {
+    "valeur": 96.7,
+    "moyenne_academie": 96.9,
+    "ecart": -0.2,
+    "percentile": 57,
+    "quintile": 3,
+    "position": "dans la moyenne"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte baisse",
+    "contexte_social": "dans la moyenne",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "recul marqué"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "294e sur 404",
+    "evolution_texte": "en forte baisse de 221 places",
+    "indicateur_cle_texte": "Point de vigilance principal : réussite, avec une valeur ajoutée de −4 points.",
+    "contexte_ips": "Le profil social de l’établissement se situe dans la moyenne académique.",
+    "phrase_courte": "En 2025, ce collège décroche au classement et se retrouve à la 294e sur 404.",
+    "phrase_longue": "En 2025, ce collège chute de 221 places et se retrouve à la 294e sur 404. Point de vigilance principal : réussite, avec une valeur ajoutée de −4 points. Le profil social de l’établissement se situe dans la moyenne académique."
+  },
+  "series": [
+    {
+      "uai": "0594415D",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 171,
+      "score": 11.73,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 68,
+      "taux_reu": 99.0,
+      "va_reu": 12.0,
+      "note_ecrit": 9.0,
+      "va_note_ecrit": -0.6,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0594415D",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 96,
+      "score": 13.08,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 62,
+      "taux_reu": 100.0,
+      "va_reu": 7.0,
+      "note_ecrit": 11.6,
+      "va_note_ecrit": 0.2,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0594415D",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 73,
+      "score": 13.1,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 60,
+      "taux_reu": 92.0,
+      "va_reu": 12.0,
+      "note_ecrit": 10.1,
+      "va_note_ecrit": 0.7,
+      "taux_acces": 97.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0594415D",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 294,
+      "score": 9.31,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 78,
+      "taux_reu": 83.0,
+      "va_reu": -4.0,
+      "note_ecrit": 9.9,
+      "va_note_ecrit": -0.3,
+      "taux_acces": 94.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

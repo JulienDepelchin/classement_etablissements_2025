@@ -1,0 +1,156 @@
+{
+  "uai": "0594628K",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE JACQUES MONOD",
+  "adresse": "1 rue de la Paix",
+  "code_postal": "59840",
+  "commune": "PERENCHIES",
+  "departement": "NORD",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.4447",
+  "latitude": 50.67,
+  "longitude": 2.97,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 170,
+    "score": 11.21,
+    "nb_classes": 404,
+    "rang_2024": 250,
+    "evolution": 80,
+    "indicateur_cle_variation": "+ taux_acces_6e_3e"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 90.0,
+    "va": -2.0,
+    "type": "negatif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 90.0,
+    "va_reu": -2.0,
+    "note_ecrit_brute": 12.5,
+    "va_note_ecrit": 0.2,
+    "taux_acces_6e_3e": 89.0,
+    "nb_candidats": 71
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 92.0,
+    "va_reu": 1.0,
+    "note_ecrit_brute": 11.6,
+    "va_note_ecrit": -0.2,
+    "taux_acces_6e_3e": 82.0,
+    "nb_candidats": 99
+  },
+  "ips": {
+    "valeur": 112.3,
+    "ecart_type": 36.2,
+    "percentile": 81,
+    "quintile": 5,
+    "bucket": "élevé",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q5"
+  },
+  "ips_academie": {
+    "valeur": 112.3,
+    "moyenne_academie": 96.9,
+    "ecart": 15.4,
+    "percentile": 81,
+    "quintile": 5,
+    "position": "très favorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte hausse",
+    "contexte_social": "très favorisé",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "progression spectaculaire"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "170e sur 404",
+    "evolution_texte": "en forte hausse de 80 places",
+    "indicateur_cle_texte": "Point de vigilance principal : réussite, avec une valeur ajoutée de −2 points.",
+    "contexte_ips": "L’établissement fait partie des établissements les plus favorisés de l’académie.",
+    "phrase_courte": "En 2025, ce collège bondit au classement et atteint la 170e sur 404 — en forte hausse de 80 places.",
+    "phrase_longue": "En 2025, ce collège gagne 80 places et se classe 170e sur 404. Point de vigilance principal : réussite, avec une valeur ajoutée de −2 points. L’établissement fait partie des établissements les plus favorisés de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0594628K",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 319,
+      "score": 9.33,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 99,
+      "taux_reu": 91.0,
+      "va_reu": -2.0,
+      "note_ecrit": 10.6,
+      "va_note_ecrit": -1.0,
+      "taux_acces": 88.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0594628K",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 266,
+      "score": 10.75,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 98,
+      "taux_reu": 93.0,
+      "va_reu": 0.0,
+      "note_ecrit": 11.5,
+      "va_note_ecrit": -0.3,
+      "taux_acces": 88.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0594628K",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 250,
+      "score": 9.68,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 99,
+      "taux_reu": 92.0,
+      "va_reu": 1.0,
+      "note_ecrit": 11.6,
+      "va_note_ecrit": -0.2,
+      "taux_acces": 82.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0594628K",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 170,
+      "score": 11.21,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 71,
+      "taux_reu": 90.0,
+      "va_reu": -2.0,
+      "note_ecrit": 12.5,
+      "va_note_ecrit": 0.2,
+      "taux_acces": 89.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

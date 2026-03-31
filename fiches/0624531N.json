@@ -1,0 +1,90 @@
+{
+  "uai": "0624531N",
+  "type_etablissement_app": "lgt",
+  "type_label": "Lycée GT",
+  "nom": "LYCEE SAINTE AUSTREBERTHE",
+  "adresse": "22 rue de la licorne",
+  "code_postal": "62170",
+  "commune": "MONTREUIL SUR MER",
+  "departement": "PAS-DE-CALAIS",
+  "secteur": "privé sous contrat",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.22945",
+  "latitude": 50.46,
+  "longitude": 1.77,
+  "classement_2025": {
+    "eligible": false,
+    "raison_exclusion": "Effectif insuffisant",
+    "rang": null,
+    "score": null,
+    "nb_classes": 127,
+    "rang_2024": null,
+    "evolution": null,
+    "indicateur_cle_variation": null
+  },
+  "indicateur_cle": null,
+  "indicateurs_2025": {
+    "taux_reu_total": 100.0,
+    "va_reu_total": 1.0,
+    "taux_acces_2nde": 87.0,
+    "va_acces_2nde": -2.0,
+    "taux_men_total": 73.0,
+    "va_men_total": -1.0,
+    "effectifs": 48
+  },
+  "indicateurs_2024": {
+    "taux_reu_total": null,
+    "va_reu_total": null,
+    "taux_acces_2nde": null,
+    "va_acces_2nde": null,
+    "taux_men_total": null,
+    "va_men_total": null
+  },
+  "ips": {
+    "valeur": 128.1,
+    "ecart_type": 28.8,
+    "percentile": 76,
+    "quintile": 4,
+    "bucket": "élevé",
+    "ref_national": 119.6,
+    "ref_departemental": 107.0,
+    "peer_group": "lgt_PAS-DE-CALAIS_Q4"
+  },
+  "ips_academie": {
+    "valeur": 128.1,
+    "moyenne_academie": 111.0,
+    "ecart": 17.1,
+    "percentile": 83,
+    "quintile": 5,
+    "position": "très favorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "nouveau",
+    "contexte_social": "très favorisé",
+    "lecture_performance": null,
+    "profil_histoire": "trajectoire stable"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": null,
+  "series": [
+    {
+      "uai": "0624531N",
+      "type_etablissement_app": "lgt",
+      "annee": 2025,
+      "rang": null,
+      "score": null,
+      "eligible": false,
+      "raison_exclusion": "nan",
+      "nb_candidats": null,
+      "taux_reu": 100.0,
+      "va_reu": 1.0,
+      "note_ecrit": null,
+      "va_note_ecrit": null,
+      "taux_acces": 87.0,
+      "va_acces": -2.0,
+      "taux_men": 73.0,
+      "va_men": -1.0
+    }
+  ]
+}

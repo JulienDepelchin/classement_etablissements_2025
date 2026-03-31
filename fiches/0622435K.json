@@ -1,0 +1,156 @@
+{
+  "uai": "0622435K",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE BELREM",
+  "adresse": "329 rue des Écoles",
+  "code_postal": "62990",
+  "commune": "BEAURAINVILLE",
+  "departement": "PAS-DE-CALAIS",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.4565",
+  "latitude": 50.42,
+  "longitude": 1.9,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 123,
+    "score": 12.09,
+    "nb_classes": 404,
+    "rang_2024": 359,
+    "evolution": 236,
+    "indicateur_cle_variation": "+ taux_reu_brut"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 96.0,
+    "va": 6.0,
+    "type": "positif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 96.0,
+    "va_reu": 6.0,
+    "note_ecrit_brute": 10.7,
+    "va_note_ecrit": 0.1,
+    "taux_acces_6e_3e": 96.0,
+    "nb_candidats": 105
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 75.0,
+    "va_reu": -9.0,
+    "note_ecrit_brute": 9.5,
+    "va_note_ecrit": -0.6,
+    "taux_acces_6e_3e": 91.0,
+    "nb_candidats": 88
+  },
+  "ips": {
+    "valeur": 89.3,
+    "ecart_type": 24.2,
+    "percentile": 38,
+    "quintile": 2,
+    "bucket": "faible",
+    "ref_national": 106.1,
+    "ref_departemental": 95.5,
+    "peer_group": "college_PAS-DE-CALAIS_Q2"
+  },
+  "ips_academie": {
+    "valeur": 89.3,
+    "moyenne_academie": 96.9,
+    "ecart": -7.6,
+    "percentile": 38,
+    "quintile": 2,
+    "position": "défavorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "forte hausse",
+    "contexte_social": "défavorisé",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "progression spectaculaire"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "123e sur 404",
+    "evolution_texte": "en forte hausse de 236 places",
+    "indicateur_cle_texte": "Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +6 points.",
+    "contexte_ips": "L’établissement se situe dans un environnement social plutôt défavorisé à l’échelle de l’académie.",
+    "phrase_courte": "En 2025, ce collège bondit au classement et atteint la 123e sur 404 — en forte hausse de 236 places.",
+    "phrase_longue": "En 2025, ce collège gagne 236 places et se classe 123e sur 404. Un indicateur ressort particulièrement : réussite, avec une valeur ajoutée de +6 points. L’établissement se situe dans un environnement social plutôt défavorisé à l’échelle de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0622435K",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 126,
+      "score": 12.34,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 104,
+      "taux_reu": 90.0,
+      "va_reu": 5.0,
+      "note_ecrit": 9.5,
+      "va_note_ecrit": 0.3,
+      "taux_acces": 96.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0622435K",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 217,
+      "score": 11.63,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 83,
+      "taux_reu": 92.0,
+      "va_reu": 5.0,
+      "note_ecrit": 10.3,
+      "va_note_ecrit": 0.0,
+      "taux_acces": 94.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0622435K",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 359,
+      "score": 7.35,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 88,
+      "taux_reu": 75.0,
+      "va_reu": -9.0,
+      "note_ecrit": 9.5,
+      "va_note_ecrit": -0.6,
+      "taux_acces": 91.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0622435K",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 123,
+      "score": 12.09,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 105,
+      "taux_reu": 96.0,
+      "va_reu": 6.0,
+      "note_ecrit": 10.7,
+      "va_note_ecrit": 0.1,
+      "taux_acces": 96.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

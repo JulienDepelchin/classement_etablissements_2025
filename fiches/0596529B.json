@@ -1,0 +1,156 @@
+{
+  "uai": "0596529B",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE MAURICE SCHUMANN",
+  "adresse": "Rue Gustave Coliez",
+  "code_postal": "59146",
+  "commune": "PECQUENCOURT",
+  "departement": "NORD",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.2017",
+  "latitude": 50.38,
+  "longitude": 3.21,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 291,
+    "score": 9.36,
+    "nb_classes": 404,
+    "rang_2024": 253,
+    "evolution": -38,
+    "indicateur_cle_variation": "+ note_ecrit_brute"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 77.0,
+    "va": -7.0,
+    "type": "negatif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 77.0,
+    "va_reu": -7.0,
+    "note_ecrit_brute": 10.2,
+    "va_note_ecrit": 0.1,
+    "taux_acces_6e_3e": 93.0,
+    "nb_candidats": 124
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 74.0,
+    "va_reu": -2.0,
+    "note_ecrit_brute": 9.3,
+    "va_note_ecrit": 0.4,
+    "taux_acces_6e_3e": 93.0,
+    "nb_candidats": 102
+  },
+  "ips": {
+    "valeur": 88.8,
+    "ecart_type": 29.9,
+    "percentile": 37,
+    "quintile": 2,
+    "bucket": "faible",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q2"
+  },
+  "ips_academie": {
+    "valeur": 88.8,
+    "moyenne_academie": 96.9,
+    "ecart": -8.1,
+    "percentile": 37,
+    "quintile": 2,
+    "position": "défavorisé"
+  },
+  "labels_editoriaux": {
+    "dynamique": "baisse",
+    "contexte_social": "défavorisé",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "trajectoire stable"
+  },
+  "contexte": {
+    "education_prioritaire": true
+  },
+  "narration": {
+    "rang_texte": "291e sur 404",
+    "evolution_texte": "en recul de 38 places",
+    "indicateur_cle_texte": "Point de vigilance principal : réussite, avec une valeur ajoutée de −7 points.",
+    "contexte_ips": "L’établissement se situe dans un environnement social plutôt défavorisé à l’échelle de l’académie.",
+    "phrase_courte": "En 2025, ce collège recule au classement, à la 291e sur 404.",
+    "phrase_longue": "En 2025, ce collège perd 38 places et recule à la 291e sur 404. Point de vigilance principal : réussite, avec une valeur ajoutée de −7 points. L’établissement se situe dans un environnement social plutôt défavorisé à l’échelle de l’académie."
+  },
+  "series": [
+    {
+      "uai": "0596529B",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 307,
+      "score": 9.6,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 124,
+      "taux_reu": 77.0,
+      "va_reu": -7.0,
+      "note_ecrit": 9.3,
+      "va_note_ecrit": 0.2,
+      "taux_acces": 91.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0596529B",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 366,
+      "score": 8.27,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 110,
+      "taux_reu": 77.0,
+      "va_reu": -10.0,
+      "note_ecrit": 9.9,
+      "va_note_ecrit": -0.5,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0596529B",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 253,
+      "score": 9.61,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 102,
+      "taux_reu": 74.0,
+      "va_reu": -2.0,
+      "note_ecrit": 9.3,
+      "va_note_ecrit": 0.4,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0596529B",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 291,
+      "score": 9.36,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 124,
+      "taux_reu": 77.0,
+      "va_reu": -7.0,
+      "note_ecrit": 10.2,
+      "va_note_ecrit": 0.1,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

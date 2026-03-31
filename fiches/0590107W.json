@@ -1,0 +1,156 @@
+{
+  "uai": "0590107W",
+  "type_etablissement_app": "college",
+  "type_label": "Collège",
+  "nom": "COLLEGE JEAN MOULIN",
+  "adresse": "Rue du 4 Septembre",
+  "code_postal": "59141",
+  "commune": "IWUY",
+  "departement": "NORD",
+  "secteur": "PU",
+  "fiche_onisep": "https://www.onisep.fr/http/redirection/etablissement/slug/ENS.15891",
+  "latitude": 50.23,
+  "longitude": 3.33,
+  "classement_2025": {
+    "eligible": true,
+    "raison_exclusion": null,
+    "rang": 124,
+    "score": 12.09,
+    "nb_classes": 404,
+    "rang_2024": 137,
+    "evolution": 13,
+    "indicateur_cle_variation": "+ taux_acces_6e_3e"
+  },
+  "indicateur_cle": {
+    "nom": "Valeur ajoutée réussite",
+    "nom_court": "réussite",
+    "valeur": 85.0,
+    "va": -1.0,
+    "type": "negatif"
+  },
+  "indicateurs_2025": {
+    "taux_reu_brut": 85.0,
+    "va_reu": -1.0,
+    "note_ecrit_brute": 10.7,
+    "va_note_ecrit": 0.8,
+    "taux_acces_6e_3e": 97.0,
+    "nb_candidats": 73
+  },
+  "indicateurs_2024": {
+    "taux_reu_brut": 86.0,
+    "va_reu": 0.0,
+    "note_ecrit_brute": 11.2,
+    "va_note_ecrit": 0.7,
+    "taux_acces_6e_3e": 93.0,
+    "nb_candidats": 81
+  },
+  "ips": {
+    "valeur": 97.8,
+    "ecart_type": 31.3,
+    "percentile": 59,
+    "quintile": 3,
+    "bucket": "moyen",
+    "ref_national": 106.1,
+    "ref_departemental": 101.7,
+    "peer_group": "college_NORD_Q3"
+  },
+  "ips_academie": {
+    "valeur": 97.8,
+    "moyenne_academie": 96.9,
+    "ecart": 0.9,
+    "percentile": 59,
+    "quintile": 3,
+    "position": "dans la moyenne"
+  },
+  "labels_editoriaux": {
+    "dynamique": "stable",
+    "contexte_social": "dans la moyenne",
+    "lecture_performance": "performance attendue",
+    "profil_histoire": "trajectoire stable"
+  },
+  "contexte": {
+    "education_prioritaire": false
+  },
+  "narration": {
+    "rang_texte": "124e sur 404",
+    "evolution_texte": "en légère progression de 13 places",
+    "indicateur_cle_texte": "Point de vigilance principal : réussite, avec une valeur ajoutée de −1 points.",
+    "contexte_ips": "Le profil social de l’établissement se situe dans la moyenne académique.",
+    "phrase_courte": "En 2025, ce collège se maintient à la 124e sur 404.",
+    "phrase_longue": "En 2025, ce collège se classe 124e sur 404. Point de vigilance principal : réussite, avec une valeur ajoutée de −1 points. Le profil social de l’établissement se situe dans la moyenne académique."
+  },
+  "series": [
+    {
+      "uai": "0590107W",
+      "type_etablissement_app": "college",
+      "annee": 2022,
+      "rang": 194,
+      "score": 11.42,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 63,
+      "taux_reu": 92.0,
+      "va_reu": 6.0,
+      "note_ecrit": 9.3,
+      "va_note_ecrit": -0.2,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0590107W",
+      "type_etablissement_app": "college",
+      "annee": 2023,
+      "rang": 355,
+      "score": 8.88,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 71,
+      "taux_reu": 80.0,
+      "va_reu": -7.0,
+      "note_ecrit": 9.9,
+      "va_note_ecrit": -0.6,
+      "taux_acces": 96.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0590107W",
+      "type_etablissement_app": "college",
+      "annee": 2024,
+      "rang": 137,
+      "score": 11.71,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 81,
+      "taux_reu": 86.0,
+      "va_reu": 0.0,
+      "note_ecrit": 11.2,
+      "va_note_ecrit": 0.7,
+      "taux_acces": 93.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    },
+    {
+      "uai": "0590107W",
+      "type_etablissement_app": "college",
+      "annee": 2025,
+      "rang": 124,
+      "score": 12.09,
+      "eligible": true,
+      "raison_exclusion": null,
+      "nb_candidats": 73,
+      "taux_reu": 85.0,
+      "va_reu": -1.0,
+      "note_ecrit": 10.7,
+      "va_note_ecrit": 0.8,
+      "taux_acces": 97.0,
+      "va_acces": null,
+      "taux_men": null,
+      "va_men": null
+    }
+  ]
+}

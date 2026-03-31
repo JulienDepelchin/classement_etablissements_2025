@@ -1,0 +1,845 @@
+{
+  "college": [
+    {
+      "uai": "0594288R",
+      "nom": "COLLEGE LOUISE MICHEL",
+      "commune": "LILLE",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 71.0,
+        "va_reu": null,
+        "note_ecrit_brute": 7.9,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 85.0,
+        "nb_candidats": 95
+      }
+    },
+    {
+      "uai": "0595168X",
+      "nom": "COLLEGE MAXENCE VAN DER MEERSCH",
+      "commune": "ROUBAIX",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 68.0,
+        "va_reu": null,
+        "note_ecrit_brute": 7.5,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 87.0,
+        "nb_candidats": 112
+      }
+    },
+    {
+      "uai": "0595394T",
+      "nom": "COLLEGE PRIVE NOTRE-DAME DE LA PAIX",
+      "commune": "LILLE",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 97.0,
+        "va_reu": 2.0,
+        "note_ecrit_brute": 13.2,
+        "va_note_ecrit": 1.0,
+        "taux_acces_6e_3e": null,
+        "nb_candidats": 60
+      }
+    },
+    {
+      "uai": "0593125B",
+      "nom": "COLLEGE PRIVE SACRE COEUR",
+      "commune": "HALLUIN",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 91.0,
+        "va_reu": null,
+        "note_ecrit_brute": 10.1,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 81.0,
+        "nb_candidats": 90
+      }
+    },
+    {
+      "uai": "0594300D",
+      "nom": "COLLEGE BAYARD",
+      "commune": "DENAIN",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 67.0,
+        "va_reu": -4.0,
+        "note_ecrit_brute": 9.0,
+        "va_note_ecrit": 0.7,
+        "taux_acces_6e_3e": 86.0,
+        "nb_candidats": 49
+      }
+    },
+    {
+      "uai": "0594308M",
+      "nom": "COLLEGE DENIS SAURAT",
+      "commune": "TRELON",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 77.0,
+        "va_reu": -2.0,
+        "note_ecrit_brute": 8.5,
+        "va_note_ecrit": -0.5,
+        "taux_acces_6e_3e": 92.0,
+        "nb_candidats": 43
+      }
+    },
+    {
+      "uai": "0595190W",
+      "nom": "COLLEGE GAYANT",
+      "commune": "DOUAI",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 59.0,
+        "va_reu": -2.0,
+        "note_ecrit_brute": 6.8,
+        "va_note_ecrit": -0.8,
+        "taux_acces_6e_3e": 96.0,
+        "nb_candidats": 49
+      }
+    },
+    {
+      "uai": "0622866D",
+      "nom": "COLLEGE JACQUES PREVERT",
+      "commune": "HEUCHIN",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 91.0,
+        "va_reu": 1.0,
+        "note_ecrit_brute": 11.7,
+        "va_note_ecrit": 0.7,
+        "taux_acces_6e_3e": 96.0,
+        "nb_candidats": 44
+      }
+    },
+    {
+      "uai": "0593177H",
+      "nom": "COLLEGE JEAN ZAY",
+      "commune": "LILLE",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 83.0,
+        "va_reu": 1.0,
+        "note_ecrit_brute": 9.1,
+        "va_note_ecrit": -0.4,
+        "taux_acces_6e_3e": 88.0,
+        "nb_candidats": 47
+      }
+    },
+    {
+      "uai": "0593182N",
+      "nom": "COLLEGE JULES FERRY",
+      "commune": "COUDEKERQUE BRANCHE",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 84.0,
+        "va_reu": 2.0,
+        "note_ecrit_brute": 10.4,
+        "va_note_ecrit": 0.2,
+        "taux_acces_6e_3e": 92.0,
+        "nb_candidats": 45
+      }
+    },
+    {
+      "uai": "0593147A",
+      "nom": "COLLEGE PRIVE NOTRE-DAME DE LOURDES",
+      "commune": "STEENVOORDE",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 98.0,
+        "va_reu": 10.0,
+        "note_ecrit_brute": 12.3,
+        "va_note_ecrit": 1.5,
+        "taux_acces_6e_3e": 95.0,
+        "nb_candidats": 48
+      }
+    },
+    {
+      "uai": "0593159N",
+      "nom": "COLLEGE PRIVE SACRE COEUR",
+      "commune": "WATTEN",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 87.0,
+        "va_reu": 1.0,
+        "note_ecrit_brute": 11.9,
+        "va_note_ecrit": 1.8,
+        "taux_acces_6e_3e": 87.0,
+        "nb_candidats": 47
+      }
+    },
+    {
+      "uai": "0593157L",
+      "nom": "COLLEGE PRIVE SAINT JOSEPH",
+      "commune": "VILLERS OUTREAUX",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_brut": 95.0,
+        "va_reu": 7.0,
+        "note_ecrit_brute": 12.5,
+        "va_note_ecrit": 2.1,
+        "taux_acces_6e_3e": 91.0,
+        "nb_candidats": 41
+      }
+    },
+    {
+      "uai": "0590055P",
+      "nom": "COLLEGE ALFRED JENNEPIN",
+      "commune": "COUSOLRE",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 79.0,
+        "va_reu": null,
+        "note_ecrit_brute": 10.3,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 86.0,
+        "nb_candidats": 28
+      }
+    },
+    {
+      "uai": "0620025R",
+      "nom": "COLLEGE DU VAL D'AUTHIE",
+      "commune": "AUXI LE CHATEAU",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 91.0,
+        "va_reu": null,
+        "note_ecrit_brute": 11.1,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 94.0,
+        "nb_candidats": 35
+      }
+    },
+    {
+      "uai": "0594295Y",
+      "nom": "COLLEGE DU WESTHOEK",
+      "commune": "COUDEKERQUE BRANCHE",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 91.0,
+        "va_reu": null,
+        "note_ecrit_brute": 9.9,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 92.0,
+        "nb_candidats": 35
+      }
+    },
+    {
+      "uai": "0595712N",
+      "nom": "COLLEGE JEAN MONNET",
+      "commune": "GRAND FORT PHILIPPE",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 79.0,
+        "va_reu": null,
+        "note_ecrit_brute": 9.4,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 98.0,
+        "nb_candidats": 39
+      }
+    },
+    {
+      "uai": "0594538M",
+      "nom": "COLLEGE JEAN ROSTAND",
+      "commune": "SAINS DU NORD",
+      "departement": "NORD",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 81.0,
+        "va_reu": null,
+        "note_ecrit_brute": 9.4,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 87.0,
+        "nb_candidats": 36
+      }
+    },
+    {
+      "uai": "0622097T",
+      "nom": "COLLEGE JEAN ROSTAND",
+      "commune": "AUCHY LES HESDIN",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PU",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 83.0,
+        "va_reu": null,
+        "note_ecrit_brute": 9.8,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 95.0,
+        "nb_candidats": 35
+      }
+    },
+    {
+      "uai": "0593152F",
+      "nom": "COLLEGE PRIVE CARDINAL LIENART",
+      "commune": "TOURCOING",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 79.0,
+        "va_reu": null,
+        "note_ecrit_brute": 9.0,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 74.0,
+        "nb_candidats": 39
+      }
+    },
+    {
+      "uai": "0622139N",
+      "nom": "COLLEGE PRIVE NOTRE-DAME",
+      "commune": "HESDIN LA FORET",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 87.0,
+        "va_reu": null,
+        "note_ecrit_brute": 11.5,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 77.0,
+        "nb_candidats": 30
+      }
+    },
+    {
+      "uai": "0593103C",
+      "nom": "COLLEGE PRIVE SACRE COEUR",
+      "commune": "ESTAIRES",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 97.0,
+        "va_reu": null,
+        "note_ecrit_brute": 11.3,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 85.0,
+        "nb_candidats": 33
+      }
+    },
+    {
+      "uai": "0622137L",
+      "nom": "COLLEGE PRIVE SACRE COEUR",
+      "commune": "FREVENT",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 96.0,
+        "va_reu": null,
+        "note_ecrit_brute": 13.3,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 89.0,
+        "nb_candidats": 26
+      }
+    },
+    {
+      "uai": "0622119S",
+      "nom": "COLLEGE PRIVE SAINT BERTIN",
+      "commune": "SAINT OMER",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 95.0,
+        "va_reu": null,
+        "note_ecrit_brute": 11.7,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 52.0,
+        "nb_candidats": 37
+      }
+    },
+    {
+      "uai": "0622112J",
+      "nom": "COLLEGE PRIVE SAINT BERTULPHE",
+      "commune": "FRUGES",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 100.0,
+        "va_reu": null,
+        "note_ecrit_brute": 12.2,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 61.0,
+        "nb_candidats": 24
+      }
+    },
+    {
+      "uai": "0593130G",
+      "nom": "COLLEGE PRIVE SAINT JOSEPH",
+      "commune": "HONDSCHOOTE",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 86.0,
+        "va_reu": null,
+        "note_ecrit_brute": 11.6,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 91.0,
+        "nb_candidats": 35
+      }
+    },
+    {
+      "uai": "0622135J",
+      "nom": "COLLEGE PRIVE SAINT JOSEPH",
+      "commune": "DESVRES",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 97.0,
+        "va_reu": null,
+        "note_ecrit_brute": 13.0,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 83.0,
+        "nb_candidats": 36
+      }
+    },
+    {
+      "uai": "0622121U",
+      "nom": "COLLEGE PRIVE SAINT LOUIS",
+      "commune": "SAINT POL SUR TERNOISE",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 100.0,
+        "va_reu": null,
+        "note_ecrit_brute": 12.6,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 91.0,
+        "nb_candidats": 37
+      }
+    },
+    {
+      "uai": "0595390N",
+      "nom": "COLLEGE PRIVE SAINT PIERRE",
+      "commune": "FOURMIES",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 95.0,
+        "va_reu": null,
+        "note_ecrit_brute": 9.8,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 84.0,
+        "nb_candidats": 37
+      }
+    },
+    {
+      "uai": "0595383F",
+      "nom": "COLLEGE PRIVE SAINTE JEANNE D'ARC",
+      "commune": "AULNOYE AYMERIES",
+      "departement": "NORD",
+      "secteur": "PR",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_brut": 87.0,
+        "va_reu": null,
+        "note_ecrit_brute": 11.0,
+        "va_note_ecrit": null,
+        "taux_acces_6e_3e": 84.0,
+        "nb_candidats": 39
+      }
+    }
+  ],
+  "lgt": [
+    {
+      "uai": "0593078A",
+      "nom": "LYCEE FONDATION DEPOORTER (GENERAL ET TECHNO.)",
+      "commune": "HAZEBROUCK",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 96.0,
+        "va_reu_total": -1.0,
+        "taux_acces_2nde": 92.0,
+        "va_acces_2nde": 6.0,
+        "taux_men_total": 67.0,
+        "va_men_total": 7.0,
+        "effectifs": 49
+      }
+    },
+    {
+      "uai": "0592976P",
+      "nom": "LYCEE HELENE BOUCHER (GENERAL ET TECHNO.)",
+      "commune": "SOMAIN",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 98.0,
+        "va_reu_total": 2.0,
+        "taux_acces_2nde": 88.0,
+        "va_acces_2nde": 2.0,
+        "taux_men_total": 60.0,
+        "va_men_total": 9.0,
+        "effectifs": 47
+      }
+    },
+    {
+      "uai": "0624531N",
+      "nom": "LYCEE SAINTE AUSTREBERTHE",
+      "commune": "MONTREUIL SUR MER",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": 1.0,
+        "taux_acces_2nde": 87.0,
+        "va_acces_2nde": -2.0,
+        "taux_men_total": 73.0,
+        "va_men_total": -1.0,
+        "effectifs": 48
+      }
+    },
+    {
+      "uai": "0592969G",
+      "nom": "LYCEE DAMPIERRE (GENERAL ET TECHNO.)",
+      "commune": "VALENCIENNES",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 64.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 62.0,
+        "va_men_total": null,
+        "effectifs": 29
+      }
+    },
+    {
+      "uai": "0593071T",
+      "nom": "LYCEE DEFOREST DE LEWARDE (GENERAL ET TECHNO.)",
+      "commune": "DOUAI",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 95.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 90.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 27.0,
+        "va_men_total": null,
+        "effectifs": 37
+      }
+    },
+    {
+      "uai": "0622807P",
+      "nom": "LYCEE HOTELIER (GENERAL ET TECHNO.)",
+      "commune": "LE TOUQUET PARIS PLAGE",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "public",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 97.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 91.0,
+        "va_men_total": null,
+        "effectifs": 35
+      }
+    },
+    {
+      "uai": "0590125R",
+      "nom": "LYCEE HOTELIER INTERNATIONAL DE LILLE (GENERAL ET TECHNO.)",
+      "commune": "LILLE",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 89.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 73.0,
+        "va_men_total": null,
+        "effectifs": 26
+      }
+    },
+    {
+      "uai": "0590184E",
+      "nom": "LYCEE JEAN ROSTAND",
+      "commune": "ROUBAIX",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 83.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 58.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 14.0,
+        "va_men_total": null,
+        "effectifs": 35
+      }
+    },
+    {
+      "uai": "0593077Z",
+      "nom": "LYCEE SAINT JOSEPH (GENERAL ET TECHNO.)",
+      "commune": "HAZEBROUCK",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 90.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 77.0,
+        "va_men_total": null,
+        "effectifs": 31
+      }
+    },
+    {
+      "uai": "0592929N",
+      "nom": "LYCEE SAINTE THERESE",
+      "commune": "AVESNES SUR HELPE",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 97.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 85.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 77.0,
+        "va_men_total": null,
+        "effectifs": 39
+      }
+    },
+    {
+      "uai": "0593034C",
+      "nom": "LYCEE THEOPHILE LEGRAND (GENERAL ET TECHNO.)",
+      "commune": "MAUBEUGE",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 77.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 53.0,
+        "va_men_total": null,
+        "effectifs": 30
+      }
+    }
+  ],
+  "lp": [
+    {
+      "uai": "0595657D",
+      "nom": "INSTITUT SAINT VINCENT DE PAUL (PROFESSIONNEL)",
+      "commune": "LOOS",
+      "departement": "NORD",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 93.0,
+        "va_reu_total": -1.0,
+        "taux_acces_2nde": 82.0,
+        "va_acces_2nde": 8.0,
+        "taux_men_total": 70.0,
+        "va_men_total": 3.0,
+        "effectifs": 27
+      }
+    },
+    {
+      "uai": "0620229M",
+      "nom": "LYCEE ANTOINE DE SAINT EXUPERY (PROFESSIONNEL)",
+      "commune": "BERCK",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "public",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 90.0,
+        "va_reu_total": 5.0,
+        "taux_acces_2nde": 78.0,
+        "va_acces_2nde": 15.0,
+        "taux_men_total": 60.0,
+        "va_men_total": 7.0,
+        "effectifs": 20
+      }
+    },
+    {
+      "uai": "0624141P",
+      "nom": "LYCEE LEONARD DE VINCI (PROFESSIONNEL)",
+      "commune": "CALAIS",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "public",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 88.0,
+        "va_reu_total": 4.0,
+        "taux_acces_2nde": 63.0,
+        "va_acces_2nde": 5.0,
+        "taux_men_total": 56.0,
+        "va_men_total": 10.0,
+        "effectifs": 25
+      }
+    },
+    {
+      "uai": "0590149S",
+      "nom": "LYCEE PIERRE FOREST (PROFESSIONNEL)",
+      "commune": "MAUBEUGE",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 70.0,
+        "va_reu_total": -1.0,
+        "taux_acces_2nde": 54.0,
+        "va_acces_2nde": 3.0,
+        "taux_men_total": 44.0,
+        "va_men_total": 5.0,
+        "effectifs": 27
+      }
+    },
+    {
+      "uai": "0595787V",
+      "nom": "LYCEE PROFESSIONNEL ALAIN SAVARY",
+      "commune": "WATTRELOS",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 56.0,
+        "va_reu_total": -12.0,
+        "taux_acces_2nde": 30.0,
+        "va_acces_2nde": -13.0,
+        "taux_men_total": 32.0,
+        "va_men_total": -4.0,
+        "effectifs": 25
+      }
+    },
+    {
+      "uai": "0590187H",
+      "nom": "LYCEE PROFESSIONNEL LOUIS LOUCHEUR",
+      "commune": "ROUBAIX",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant",
+      "indicateurs": {
+        "taux_reu_total": 61.0,
+        "va_reu_total": -2.0,
+        "taux_acces_2nde": 15.0,
+        "va_acces_2nde": -30.0,
+        "taux_men_total": 39.0,
+        "va_men_total": 13.0,
+        "effectifs": 28
+      }
+    },
+    {
+      "uai": "0620121V",
+      "nom": "LYCEE PROFESSIONNEL FLORA TRISTAN",
+      "commune": "LILLERS",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "public",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 94.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 47.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 67.0,
+        "va_men_total": null,
+        "effectifs": 18
+      }
+    },
+    {
+      "uai": "0590249A",
+      "nom": "LYCEE PROFESSIONNEL JACQUES-YVES COUSTEAU",
+      "commune": "WASQUEHAL",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 96.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 42.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 68.0,
+        "va_men_total": null,
+        "effectifs": 25
+      }
+    },
+    {
+      "uai": "0592832H",
+      "nom": "LYCEE PROFESSIONNEL VERTES FEUILLES",
+      "commune": "SAINT ANDRE",
+      "departement": "NORD",
+      "secteur": "public",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 76.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 55.0,
+        "va_acces_2nde": 5.0,
+        "taux_men_total": 43.0,
+        "va_men_total": null,
+        "effectifs": 21
+      }
+    },
+    {
+      "uai": "0622199D",
+      "nom": "LYCEE SAINT DENIS (PROFESSIONNEL)",
+      "commune": "SAINT OMER",
+      "departement": "PAS-DE-CALAIS",
+      "secteur": "privé sous contrat",
+      "raison": "Effectif insuffisant + donnees manquantes",
+      "indicateurs": {
+        "taux_reu_total": 100.0,
+        "va_reu_total": null,
+        "taux_acces_2nde": 52.0,
+        "va_acces_2nde": null,
+        "taux_men_total": 79.0,
+        "va_men_total": null,
+        "effectifs": 14
+      }
+    }
+  ]
+}
